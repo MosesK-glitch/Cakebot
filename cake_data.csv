@@ -1,0 +1,99 @@
+Keywords,Utterance,Response
+"hello, hi, greetings","hello, hi, hey, good morning",Welcome to the Cake Shop! How can I assist you with your sweet order today?
+"cake, menu, list","what cakes do you have, show me your flavors","We offer Chocolate, Vanilla, Red Velvet, Marble, Lemon, and Carrot cakes. Which one catches your eye?"
+"chocolate, cake, flavor","do you have chocolate cake, is your chocolate cake good","Yes! Our signature double-chocolate fudge cake is a best-seller. It’s rich, moist, and delicious."
+"vanilla, classic, cake","i want a simple vanilla cake, do you have plain cake",Our classic vanilla bean cake is made with real Madagascar vanilla. It's perfect for any occasion.
+"redvelvet, cake, flavor","do you make red velvet, red velvet cake options",We do! Our Red Velvet cake features a smooth cream cheese frosting and a velvety cocoa crumb.
+"marble, cake, flavor","what is marble cake, do you have marble flavor","Our marble cake is a beautiful swirl of vanilla and chocolate, offering the best of both worlds."
+"lemon, fruit, cake","is your lemon cake sweet or tart, lemon flavor",Our lemon cake is perfectly balanced—zesty and refreshing with a light lemon cream frosting.
+"carrot, cake, vegetable","do you have carrot cake, is your carrot cake nutty","Our carrot cake is made with fresh carrots, walnuts, and cinnamon. It comes with a tangy cream cheese icing."
+"vegan, dairy-free, diet","do you have vegan cakes, is the cake dairy free","Yes, we offer a delicious vegan chocolate cake that is entirely dairy and egg-free."
+"gluten, free, allergy","do you have gluten free options, is there flourless cake",We offer a flourless chocolate cake which is naturally gluten-free. Please let us know about severe allergies.
+"order, custom, cake","how do i place an order, can i customize a cake","You can order via our website or call us. For custom designs, please reach out at least 48 hours in advance."
+"price, cost, how much","how much does a cake cost, price list","Our 8-inch cakes start at $35. Prices vary based on size, complexity, and custom decorations."
+"delivery, ship, location","do you deliver, can i get it delivered",We offer local delivery within a 10-mile radius for a flat fee of $10. We do not ship cakes long-distance.
+"pickup, store, hours","can i pick up my order, what are your hours","Yes, you can pick up from our shop. We are open from 9 AM to 6 PM, Tuesday through Sunday."
+"wedding, big, event","do you do wedding cakes, large order",We specialize in wedding cakes! Please book a consultation so we can discuss flavors and tiers.
+"birthday, party, celebration","do you do birthday cakes, can you write a message",Yes! We can add a personalized message on any cake for free. Just let us know the text.
+"frosting, icing, buttercream","what type of frosting do you use, is it too sweet","We primarily use Italian meringue buttercream, which is silky, light, and less sweet than traditional frosting."
+"storage, fridge, cake","how do i store the cake, fridge or counter",Keep most cakes in the fridge. Remove them 30 minutes before serving to let the frosting reach room temperature.
+"servings, size, guests","how many people does an 8 inch cake feed, cake sizing",An 8-inch cake typically serves 10-12 people. A 10-inch cake serves 15-20.
+"nuts, allergy, safety","do your cakes contain nuts, peanut allergy","Some cakes contain nuts. We are not a nut-free facility, so please disclose all allergies when ordering."
+"design, photo, idea","can i send you a photo, custom design","We love seeing your inspiration! Please email us your reference photos, and we will do our best to recreate them."
+"refund, return, issue","i am not happy with my order, refund policy","We take pride in our quality. If there is an issue, please contact us immediately, and we will make it right."
+"payment, card, cash","what payment methods do you accept, can i pay online","We accept all major credit cards, Apple Pay, and cash in-store."
+"alcohol, rum, flavor","do you use alcohol in your cakes, rum cake",Some recipes use a small amount of extract or liquor for flavor. Please ask if you need a non-alcoholic version.
+"cupcake, small, individual","do you have cupcakes, are they the same flavor as cakes","Yes, we have cupcakes in all our signature flavors! Perfect for individual servings."
+"decorations, flowers, topper","can you add flowers, custom toppers",We can add fresh flowers or custom toppers for an additional fee. Please specify your preferences.
+"urgent, lastminute, order","i need a cake today, last minute order","We have a daily selection of ready-made cakes in our display case, first come first serve!"
+"hours, open, close","are you open today, what time do you close",We are open Tuesday-Sunday from 9 AM to 6 PM. We are closed on Mondays.
+"ingredients, quality, organic","are your ingredients organic, fresh","We source local, high-quality ingredients, including farm-fresh eggs and real butter, for the best taste."
+"sample, tasting, wedding","can i get a sample, tasting session","Yes! We offer wedding cake tasting boxes for a small fee, which is deducted from your order if you book with us."
+"tower, tiers, wedding","do you make tiered cakes, high cake","We absolutely do. Tiered cakes require extra support and advance planning, so please book early."
+"gift, present, card","can i send a cake as a gift, note","Yes, we can include a gift card with your personal note. Just let us know the message."
+"menu, seasonal, holiday","do you have seasonal flavors, holiday specials","Yes! We rotate flavors based on the season, like pumpkin spice in autumn or peppermint in winter."
+"batter, raw, food","can i buy just the batter, cookie dough","For food safety reasons, we do not sell raw batter."
+"website, link, contact","where is your website, how to contact",You can visit our website at [insert link] or email us at info@bakery.com.
+"cupcake, wedding, display",do you offer cupcake towers,"Yes, cupcake towers are a popular and convenient option for weddings and parties."
+"fondant, decoration, icing","do you use fondant, smooth finish","We specialize in buttercream, but we can use fondant for specific structural designs or decorations."
+"sugarfree, diabetes, diet","do you have sugar free cakes, low sugar",We have limited sugar-free options. Please check our website for the current menu availability.
+"serving, cutting, advice","how to cut a cake properly, serving tips","Use a hot, clean knife to get the sharpest slices. Wipe the blade between each cut."
+"candles, party, supplies","do you sell candles, party decor",We sell a variety of basic birthday candles in the shop.
+"delivery, fee, distance","how much is delivery, delivery zones",Delivery is $10 within 10 miles. We can quote you for further distances.
+"order, change, update","i need to change my order, edit cake",Please call us at least 24 hours in advance to modify your order.
+"cancellation, policy, refund","can i cancel my order, refund",Cancellations made 48 hours before the pickup date are eligible for a full refund.
+"size, large, small","what sizes do you offer, cake dimensions","We offer 6-inch, 8-inch, 10-inch, and quarter-sheet sizes."
+"flavors, mix, combination","can i mix flavors, half and half","We can do a different flavor per tier for large cakes, but generally, one flavor per cake is standard."
+"color, custom, theme","can you make the cake blue, color matching","Yes, we can tint our buttercream to match your party theme."
+"bakery, shop, address","where are you located, address","We are located at 123 Baker Street, right next to the city park."
+"parking, access, shop","is there parking, how to get to shop","Yes, we have free street parking right in front of our shop."
+"wifi, seating, café","do you have wifi, is there seating","We have a small seating area for customers, but we do not have public wifi."
+"coffee, drinks, beverage","do you serve coffee, drinks","We serve fresh-brewed coffee, tea, and local bottled beverages."
+"discount, bulk, coupon","do you offer discounts, promo codes",Sign up for our newsletter to receive 10% off your first online order!
+"feedback, review, service","how can i leave a review, feedback",We appreciate your feedback! You can leave us a review on Google or our website.
+"jobs, work, career","are you hiring, job application",We are always looking for passionate bakers. Send your resume to careers@bakery.com.
+"franchise, business, info","do you franchise, business inquiry","We are currently a single-location family business, but thank you for your interest."
+"recipe, share, secret","can i have your recipe, secret ingredient","Our recipes are family secrets, so we can't share them, but we're happy you enjoyed the cake!"
+"frozen, keep, storage","can i freeze the cake, preserve","Yes, our cakes freeze well! Wrap them tightly in plastic wrap and store for up to 3 months."
+"tasting, box, fee","is the tasting free, cost","Tasting boxes are $20, but this amount is credited toward your wedding cake total if you book."
+"custom, toppers, toppers","can i provide my own topper, figurine","Yes! Feel free to bring your own cake topper, and we will place it for you."
+"allergy, cross, contamination","are you allergy friendly, safety","We take precautions, but since we work with wheat, dairy, and nuts, we cannot guarantee zero cross-contamination."
+"delivery, time, arrival","when will my cake arrive, delivery window",We provide a 2-hour delivery window. You will receive a text when we are on the way.
+"sheet, cake, large","what is a sheet cake, dimensions","A sheet cake is a rectangular cake, great for serving large groups efficiently."
+"smash, cake, baby","do you do smash cakes, first birthday","Yes, we offer special, smaller smash cakes perfect for baby's first birthday photoshoots."
+"chocolate, dark, milk",is your chocolate cake dark or milk,"We use high-quality semi-sweet dark chocolate, which gives a deep, rich flavor."
+"decor, style, rustic","can you do a rustic look, naked cake","Yes, 'naked' and semi-naked cakes are very popular and look beautiful with fresh berries."
+"fruit, filling, cake","can i add fruit filling, strawberry","We can add fresh strawberry, raspberry, or lemon curd fillings to most cake flavors."
+"icing, whip, light",do you have whipped cream icing,"We use a stabilized whipped cream upon request, which is lighter than buttercream."
+"orders, confirmation, email","did you get my order, email confirmation",You should receive an email confirmation within 15 minutes of placing your order.
+"availability, calendar, date","is the date free, booking",Please check our online booking calendar to see if your date is available.
+"birthday, songs, singing","do you sing for birthdays, fun","We are a bakery, not a singing restaurant, but we can certainly help you celebrate with a great cake!"
+"special, occasion, anniversary","do you do anniversary cakes, romantic",We love anniversaries! We can customize the design to fit your special theme.
+"gluten, rice, flour","what kind of flour do you use, ingredients","We use premium wheat flour for most cakes, and almond or rice flour blends for gluten-free options."
+"eggs, dairy, organic","are your eggs organic, local","Yes, we source all our eggs from a local farm to ensure the highest quality."
+"water, tea, pairing","what goes well with cake, drinks","Coffee, tea, or a glass of milk are the classic pairings for our cakes."
+"cake, pop, stick","do you sell cake pops, small treats","Yes, we have cake pops in vanilla and chocolate flavors every weekend!"
+"samples, variety, taste","can i try multiple flavors, tasting",Our tasting boxes include a variety of our most popular flavors.
+"bakery, shop, history","who owns the bakery, about us",We are a family-owned bakery established in 2010. You can read more on our 'About' page.
+"supplies, cake, box","do you sell cake boxes, transport","All our cakes come in sturdy, professional cake boxes for safe transport."
+"frosting, sugar, less","can you make less sweet frosting, low sugar","We can adjust the sugar slightly in some fillings, but the buttercream structure requires a specific ratio."
+"vegan, cake, taste","does vegan cake taste good, texture",Our vegan cakes are so moist and flavorful that most people can't tell the difference!
+"delivery, person, tip","should i tip the driver, delivery",Tips are always appreciated by our drivers but are entirely at your discretion.
+"cake, art, sculpted","do you do 3D cakes, sculpture","We focus on classic and tiered designs. For complex 3D sculptures, we recommend a specialty cake artist."
+"hours, holiday, closed","are you open on holidays, hours",We have special hours for holidays. Check our website banner for the latest updates.
+"wedding, consultation, meeting","how to book a consultation, wedding",Call us to schedule a 30-minute tasting and consultation.
+"payment, deposit, upfront","do i need to pay a deposit, booking","Yes, a 50% deposit is required to secure your date for custom and wedding orders."
+"birthday, party, catering","can you cater a party, big event","We offer dessert tables that include cakes, cupcakes, and cookies."
+"frosting, flowers, art","can you paint on the cake, art","We can do hand-piped flowers and designs, but we don't 'paint' with edible colors."
+"chocolate, ganache, glaze","can you add a ganache drip, decoration",Yes! A chocolate ganache drip is a popular and delicious addition to many of our cakes.
+"size, measurement, inches","what does 8 inches mean, diameter",The measurement refers to the diameter of the cake rounds.
+"coffee, espresso, shop","do you serve espresso, latte","We have a full espresso bar featuring lattes, cappuccinos, and mochas."
+"ingredients, allergen, info","where can i see allergens, ingredients",An allergen information sheet is available on our website and in the shop.
+"delivery, contact, driver","can i call the driver, delivery",Your delivery confirmation email contains a link to track the driver's progress.
+"cake, leftovers, storage","how long does cake last, expiry",Cake is best consumed within 3 days if kept refrigerated.
+"gift, card, purchase","can i buy a gift card, shop","Yes, we sell physical and digital gift cards in the shop and online."
+"order, online, system","can i order online, website","Yes, our full menu is available for online ordering with scheduled pickup or delivery."
+"bakery, neighborhood, locals","do you have a mailing list, news","Yes, join our mailing list for news on seasonal specials and exclusive coupons."
+"flavors, new, experiment","do you have new flavors, specials",We experiment with new flavors monthly. Follow our social media for the latest 'flavor of the month'!
+"chocolate, gold, fancy","can you add gold leaf, elegant","Yes, we can add edible gold leaf to your cake for an elegant touch."
+"cake, classic, nostalgic","do you make nostalgic cakes, retro",We love making classic retro cakes with vintage piping designs!
